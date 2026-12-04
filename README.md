@@ -3,7 +3,7 @@
 <p>
 I'm a mainly back-end developer that occasionally does some front-end.
 
-I currently live in Germany and it's 02:14 during the night.<br />
+I currently live in Germany and it's 04:29 during the night.<br />
 The weather here is clear with temperatures of 6.8 °C.
 
 In total I have coded for 1,256 hrs 43 mins with an average of 1 hr 56 mins a day.
@@ -70,9 +70,9 @@ _Definitely not a configuration that I would recommend to normal users._
 
 <h3>Metrics:</h3>
 <p>
-  <img alt="Power Usage" src="https://img.shields.io/badge/Power_Usage-38W-green">
+  <img alt="Power Usage" src="https://img.shields.io/badge/Power_Usage-42W-green">
   </br></br>
-  <img alt="CPU Usage" src="https://img.shields.io/badge/CPU_Usage-7.5%25-orange">
+  <img alt="CPU Usage" src="https://img.shields.io/badge/CPU_Usage-8.0%25-orange">
   <img alt="Memory Usage" src="https://img.shields.io/badge/Ram_Usage-44.5GB/80GB-blue">
   <img alt="Disk Usage" src="https://img.shields.io/badge/NVME_Disk_Usage-976.5GB/2000GB-purple">
 </p>
@@ -89,5 +89,5 @@ E-Mail: <a href="mailto://contact@pixelic.dev">contact@pixelic.dev</a><br/>
 ------------------------------------------------------------------
 <p align="center">
 This <b>README.md</b> file gets updated <b>every 3 hours</b>!</br>
-Last update: 04/12/2026, 01:14:27 (GMT/UTC)
+Last update: 04/12/2026, 03:29:49 (GMT/UTC)
 </p>
