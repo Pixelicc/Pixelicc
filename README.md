@@ -1,12 +1,12 @@
-<h1>Hii! I'm Pixelic 😴<img src="https://hit.yhype.me/github/profile?user_id=69585766"></h1>
+<h1>Hii! I'm Pixelic 👀<img src="https://hit.yhype.me/github/profile?user_id=69585766"></h1>
 
 <p>
 I'm a mainly back-end developer that occasionally does some front-end.
 
-I currently live in Germany and it's 04:34 during the night.<br />
-The weather here is cloudy ☁️ with temperatures of 6.3 °C.
+I currently live in Germany and it's 07:39 during the night.<br />
+The weather here is rainy 🌧️ with temperatures of 7.8 °C.
 
-In total I have coded for 1,273 hrs 6 mins with an average of 1 hr 57 mins a day.
+In total I have coded for 1,277 hrs 27 mins with an average of 1 hr 57 mins a day.
 My best day was on 11/07/2023 with 12 hrs 8 mins.
 </p>
 
@@ -70,9 +70,9 @@ _Definitely not a configuration that I would recommend to normal users._
 
 <h3>Metrics:</h3>
 <p>
-  <img alt="Power Usage" src="https://img.shields.io/badge/Power_Usage-44W-green">
+  <img alt="Power Usage" src="https://img.shields.io/badge/Power_Usage-53W-green">
   </br></br>
-  <img alt="CPU Usage" src="https://img.shields.io/badge/CPU_Usage-5.5%25-orange">
+  <img alt="CPU Usage" src="https://img.shields.io/badge/CPU_Usage-7.7%25-orange">
   <img alt="Memory Usage" src="https://img.shields.io/badge/Ram_Usage-44.3GB/80GB-blue">
   <img alt="Disk Usage" src="https://img.shields.io/badge/NVME_Disk_Usage-976.5GB/2000GB-purple">
 </p>
@@ -89,5 +89,5 @@ E-Mail: <a href="mailto://contact@pixelic.dev">contact@pixelic.dev</a><br/>
 ------------------------------------------------------------------
 <p align="center">
 This <b>README.md</b> file gets updated <b>every 3 hours</b>!</br>
-Last update: 13/12/2026, 03:34:48 (GMT/UTC)
+Last update: 13/12/2026, 06:39:29 (GMT/UTC)
 </p>
