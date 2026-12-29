@@ -2,13 +2,13 @@
   "module": "index.ts",
   "type": "module",
   "dependencies": {
-    "axios": "1.21.1",
+    "axios": "1.23.0",
     "handlebars": "4.7.10"
   },
   "peerDependencies": {
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "devDependencies": {
-    "@types/bun": "1.4.4"
+    "@types/bun": "1.5.0"
   }
 }
